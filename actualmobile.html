@@ -1,0 +1,243 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Mobiles</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Arial, sans-serif;
+        }
+
+        body {
+            background-color: #f2f2f2;
+        }
+
+        header {
+            background-color: #222;
+            color: white;
+            padding: 15px 30px;
+            display: flex;
+            align-items: center;
+            gap: 25px;
+        }
+
+        .logo h1 {
+            font-size: 24px;
+        }
+
+        .search-bar input {
+            padding: 7px 12px;
+            width: 220px;
+            border-radius: 4px;
+            border: none;
+            outline: none;
+        }
+
+        nav {
+            margin-left: auto;
+            display: flex;
+            gap: 20px;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            font-size: 16px;
+        }
+
+        nav a:hover {
+            text-decoration: underline;
+        }
+
+        .container {
+            padding: 30px;
+        }
+
+        h2 {
+            text-align: center;
+            margin-bottom: 25px;
+        }
+
+        .mobile-list {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 20px;
+        }
+
+        .mobile {
+            background-color: white;
+            padding: 15px;
+            border-radius: 8px;
+            text-align: center;
+            box-shadow: 0 0 10px rgba(0,0,0,0.1);
+        }
+
+        .mobile img {
+            width: 100%;
+            height: 160px;
+            object-fit: contain;
+            margin-bottom: 10px;
+        }
+
+        .mobile h3 {
+            margin: 8px 0;
+        }
+
+        .price {
+            color: green;
+            font-weight: bold;
+            margin: 8px 0;
+        }
+
+        .mobile button {
+            padding: 8px 15px;
+            border: none;
+            background-color: #007bff;
+            color: white;
+            border-radius: 4px;
+            cursor: pointer;
+        }
+
+        .mobile button:hover {
+            background-color: #0056b3;
+        }
+
+        footer {
+            background-color: #222;
+            color: white;
+            text-align: center;
+            padding: 10px;
+            margin-top: 30px;
+        }
+
+        @media (max-width: 900px) {
+            .mobile-list {
+                grid-template-columns: repeat(2, 1fr);
+            }
+        }
+
+        @media (max-width: 500px) {
+            .mobile-list {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+<header>
+    <div class="logo">
+        <h1>Willcart</h1>
+    </div>
+
+    <div class="search-bar">
+        <input type="text" placeholder="Search Products">
+    </div>
+
+    <nav>
+        <a href="index.html">Home</a>
+       
+       
+        <a href="login.html">Login</a>
+    </nav>
+</header>
+
+<div class="container">
+    <h2>Available Mobiles</h2>
+
+    <div class="mobile-list">
+       
+        <!--1-->
+        <div class="mobile">
+            <img src="https://encrypted-tbn1.gstatic.com/shopping?q=tbn:ANd9GcQlHBbpGEyi97RuMbT4SYQsX752Fx0od4_9gifCBXW88DofHKV42UoffLAb4Kf3QBt2a7zdTcczCfl5EiX4OKOPWm7iE8uxogZBT28lEHPO-ATL4C-KHttECQrjDQRZ_RecJjelBQ&usqp=CAc">
+            <h3>Samsung Galaxy S23</h3>
+            <h4>Samsung Galaxy S23 5G (Phantom Black, 256 GB) (8 GB RAM)</h4><h4>JustHere
+               81,654 Ratings & 5,442 Reviews</h4>
+            <p class="price">₹74,999</p>
+          
+          <h4><a style="background-color: rgb(0, 94, 255); color: white; box-sizing: content-box; border-radius: 4px; padding: 2px 5px ;" href="#">Shop Now</a></h4>
+        </div>
+
+
+         <!--2-->
+        <div class="mobile">
+         <img src=" https://encrypted-tbn3.gstatic.com/shopping?q=tbn:ANd9GcTTZazXGDnkIQ1MK9g-lLMOaMlkU5gTjaEtfQAzN5T6ErBirrjpHGzIYI0JvAoCCaBew9kGNO6OIwpG6FaJj2BptIFjleIpzvDGFOJDmyTa">
+         <h3>iPhone 15</h3>
+         <p><h4>Apple iPhone 15 (Pink, 256 GB)
+         71,966 Ratings & 9,505 Reviews</h4></p>
+        <p class="price">₹69,999</p>
+        <h4><a style="background-color: rgb(0, 94, 255); color: white; box-sizing: content-box; border-radius: 4px; padding: 2px 5px ;" href="#">Shop Now</a></h4>
+        </div>
+
+         <!--3-->
+        <div class="mobile">
+            <img src="https://rukminim2.flixcart.com/image/312/312/xif0q/mobile/b/n/y/11-5g-cph2447-oneplus-original-imah4fq3cywdrqvf.jpeg?q=70">
+            <h3>OnePlus 11</h3>
+            <h3>OnePlus 11 5G (Eternal Green, 256 GB) (16 GB RAM)</h3>
+              <h4>51,921 Ratings & 161 Reviews</h4>
+              <p class="price">₹56,999</p>
+             <h4><a style="background-color: rgb(0, 94, 255); color: white; box-sizing: content-box; border-radius: 4px; padding: 2px 5px ;" href="#">Shop Now</a></h4>
+        </div>
+
+         <!--4-->
+       <div class="mobile">
+            <img src="https://rukminim2.flixcart.com/image/312/312/xif0q/mobile/p/u/a/-original-imahgrzkzuacqyqq.jpeg?q=70">
+            <h3>OnePlus 11</h3>
+            <h3>MOTOROLA Edge 70 (PANTONE Bronze Green, 256 GB) (8 GB RAM)</h3>
+              <h4>1,724 Ratings & 161 Reviews</h4>
+              <p class="price">₹35,999</p>
+             <h4><a style="background-color: rgb(0, 94, 255); color: white; box-sizing: content-box; border-radius: 4px; padding: 2px 5px ;" href="#">Shop Now</a></h4>
+        </div>
+           
+         <!--5-->
+         <div class="mobile">
+            <img src="https://rukminim2.flixcart.com/image/312/312/xif0q/mobile/u/o/v/galaxy-m17-5g-sm-m176b-ds-samsung-original-imahhmyxzqxhwpc3.jpeg?q=70">
+            
+            <h3>Samsung Galaxy M17 5G (Sapphire Black, 128 GB) (4 GB RAM)</h3>
+              <h4>3222 Ratings & 12 Reviews</h4>
+              <p class="price">₹14,999</p>
+               <h4><a style="background-color: rgb(0, 94, 255); color: white; box-sizing: content-box; border-radius: 4px; padding: 2px 5px ;" href="#">Shop Now</a></h4>
+        </div>
+
+          <!--6-->
+       <div class="mobile">
+            <img src="https://encrypted-tbn1.gstatic.com/shopping?q=tbn:ANd9GcTYRaaxb1U8h-p15QL9rxQUDk450UIrsSEHVumwPYXB397wqrF0gYz3UndD2GqXLbZsslpCGb6CjZO-ezLw6GSMkJFJLkHtxpSOrqpMIFDc2ptDaDX2cB2vSQ">
+           <h3>Infinix GT 30 Pro 5G+ (Blade White, 256 GB) (8 GB RAM)</h3>
+              <h4>3222 Ratings & 12 Reviews</h4>
+              <p class="price">₹25,999</p>
+               <h4><a style="background-color: rgb(0, 94, 255); color: white; box-sizing: content-box; border-radius: 4px; padding: 2px 5px ;" href="#">Shop Now</a></h4>
+        </div>
+
+        <!--7-->
+       <div class="mobile">
+            <img src="https://encrypted-tbn0.gstatic.com/shopping?q=tbn:ANd9GcSyvmXa2PeJG-oCFjtim9qiXOKMmXv6bfEKMNlPelcHQmHCLYtfFq_lDn2c_IruqzNxIuDEPJ4BGX15Fw27TRcS221mEKg9Aw">
+           <h3>OPPO Reno13 Pro 5G (Mist Lavender, 256 GB) (12 GB RAM)</h3>
+            <h4>3222 Ratings & 17 Reviews</h4>
+            <p class="price">₹39,999</p>
+            <h4><a style="background-color: rgb(0, 94, 255); color: white; box-sizing: content-box; border-radius: 4px; padding: 2px 5px ;" href="#">Shop Now</a></h4>
+        </div>
+
+         <!--8-->
+       <div class="mobile">
+        <img src="https://rukminim2.flixcart.com/image/312/312/xif0q/mobile/f/7/y/-original-imahgjfv5quqzfkg.jpeg?q=70">
+        <h3>vivo V60e (Noble Gold, 256 GB) (8 GB RAM)</h3>
+        <h4>2,592 Ratings & 158 Reviews</h4>
+        <p class="price">₹19,999</p>
+        <h4><a style="background-color: rgb(0, 94, 255); color: white; box-sizing: content-box; border-radius: 4px; padding: 2px 5px ;" href="#">Shop Now</a></h4>
+
+
+    </div>
+</div>
+
+<footer>
+    <p>© 2026 Willcart | All Rights Reserved</p>
+</footer>
+
+</body>
+</html>

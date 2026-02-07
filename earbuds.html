@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Willcart - Laptops</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial,sans-serif;
+}
+
+body{
+    background:#f2f2f2;
+}
+
+/* HEADER */
+header{
+    background:#222;
+    color:#fff;
+    padding:15px 25px;
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+}
+
+nav a{
+    color:#fff;
+    margin-left:15px;
+    text-decoration:none;
+}
+
+/* PRODUCT GRID */
+.grid{
+    display:grid;
+    grid-template-columns:repeat(3,1fr);
+    gap:20px;
+    padding:25px;
+}
+
+.card{
+    background:#fff;
+    padding:15px;
+    text-align:center;
+    border-radius:6px;
+}
+
+.card img{
+    width:100%;
+    height:300px;
+    object-fit:contain;
+}
+
+.price{
+    color:green;
+    font-weight:bold;
+    margin:8px 0;
+}
+
+.btn{
+    display:inline-block;
+    background:#005eff;
+    color:#fff;
+    padding:6px 12px;
+    border-radius:4px;
+    text-decoration:none;
+}
+
+/* FOOTER */
+
+footer {
+    background-color: #222;
+    color: white;
+    text-align: center;
+    padding: 10px;
+    margin-top: 30px;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <h2>Willcart - Earbuds</h2>
+    <nav>
+        <a href="index.html">Home</a>
+       
+        <a href="login.html">Login</a>
+    </nav>
+</header>
+
+<div class="grid">
+      <!--1-->
+    <div class="card">
+        <img src="https://m.media-amazon.com/images/I/61QyJsjiBcL._SX679_.jpg
+">
+        <h3>  OnePlus Nord Buds 3 Pro</h3>
+        <h5> OnePlus Nord Buds 3 Pro Truly Wireless Bluetooth Earbuds with Upto 49dB Active Noise Cancellation,12.4mm Dynamic Drivers,10mins for 11Hrs Fast Charging with Upto 44Hrs Music Playback [Soft Jade]</h5>
+       <h4><p class="price" >-29% ₹2,609</p> </h4>
+       <h4><p class="price" style="color: gray;"> M.R.P.: ₹3,699</p></h4>
+         <a class="btn">Shop</a>
+        <h4></h4>
+    </div>
+    
+    <!--2-->
+    <div class="card">
+         <img src="https://m.media-amazon.com/images/I/51oUkepEvzL._SX425_.jpg">
+         <h3>realme Buds Air
+</h3>
+         <h5> realme Buds Air 8,11mm+6mm Dual Dynamic Bass Drivers,58Hrs Playtime, 55dB ANC,6 Mic ENC, 45ms Low Latency, 360° Spatial Audio, Hi-Res LHDC, IP55 Dust & Water Resistant, BT v5.4 (Master Grey)</h5>
+         <h4><p class="price" >  -28% ₹3,799 </p></h4>
+         <h4><p class="price" style="color: gray;">  M.R.P.: ₹5,299</p></h4>
+         <a class="btn">Shop</a>
+        <h4></h4>
+    </div>
+
+<!--3-->
+   <div class="card">
+         <img src="https://m.media-amazon.com/images/I/71ke2BEdIhL._AC_UY218_.jpg
+">
+
+         <h3> Samsung Galaxy Buds3 Pro</h3>
+         <h5> Samsung Galaxy Buds3 Pro Wireless Earbuds, Powered by Galaxy AI, IP57, Active Noise Cancellation, Adaptive Noise Control, 37hrs Battery, 360 Surround Sound, Pinch Controls, Galaxy Ecosystem, Silver
+ </h5>
+         <h4><p class="price" >-24% ₹18,999</p></h4>
+         <h4><p class="price" style="color: gray;">M.R.P.: ₹24,999 </p></h4>
+         <a class="btn">Shop</a>	</a>
+         <h4>M.R.P.: ₹24,999
+</h4>
+    </div>
+
+<!--4-->
+   <div class="card">
+         <img src="https://encrypted-tbn1.gstatic.com/shopping?q=tbn:ANd9GcTsysC9pJYIqDea7dcT6ckUExt_XSa6lWyl1sGOWFYOhulDJ_fqtLO4JXG4axs2JO4LxPJx6FC97LHvV6fXMNJq3jB35rlGd0s5eLQCSxBik4Cvbe1kvy85I8UG2KxVEGRBXVNMD_A&usqp=CAc">
+         <h3> Boat Nirvana Space</h3>
+         <h5> Boat Nirvana Space, 360 Spatial Audio, Active Noise Cancellation (~32dB), 100Hrs Battery,4Mics ENx, Fast Charge, v5.3 Bluetooth TWS in Ear Earbuds Wireless Earphones with mic (Celestial White) </h5>
+         <h4><p class="price">-82% ₹1,399</p></h4>
+         <h4><p class="price" style="color: gray;">M.R.P.: ₹7,990</p></h4>
+         <a class="btn">Shop</a>
+         <h4></h4>
+    </div>
+
+ <!--5-->
+   <div class="card">
+         <img src="https://m.media-amazon.com/images/I/61oPWuyuT2L._SY355_.jpg">
+         <h3>Boat 2025 Launch Airdopes 219 </h3>
+         <h5> Boat 2025 Launch Airdopes 219, 4Mics ENx, 40H Battery, Best in Segment for Calling, Stream Ad Free Music via App Support, Bluetooth Earbuds, TWS Ear Buds Wireless Earphones with mic (Forest Sage)
+</h5>
+         <h4><p class="price">-72% ₹1,099 </p></h4>
+         <h4><p class="price" style="color: gray;">M.R.P.: ₹3,990</p></h4>
+         <a class="btn">Shop</a>
+         <h4></h4>
+    </div>
+
+<!--6-->
+   <div class="card">
+        <img src="https://m.media-amazon.com/images/I/51rBTGbXwKL._SY355_.jpg
+">
+         <h3>amazon basics TWS in-Ear Earbuds (S94)
+</h3>
+         <h5> amazon basics TWS in-Ear Earbuds (S94) with Fast Charging up to 40 Hours of Playtime | Dual 10mm Driver | IPX4 Water-Resistance | Bluetooth 5.3 | Touch Control (White)</h5>
+         <h4><p class="price"> -64% ₹719
+	</p></h4>
+         <h4><p class="price" style="color: gray;">M.R.P.: ₹1,999</p></h4>
+         <a class="btn">Shoop</a>
+         <h4></h4>
+    </div>
+
+    </div>
+
+<footer>
+    © 2026 Willcart
+    <div class="footer-bottom">
+        <p>© 2026 WillcartElectronics. All rights reserved.</p>
+        <p>Secure Payments | Genuine Products | Fast Delivery</p>
+    </div>
+</footer>
+
+</body>
+</html>

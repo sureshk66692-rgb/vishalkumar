@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Willcart - Laptops</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial,sans-serif;
+}
+
+body{
+    background:#f2f2f2;
+}
+
+/* HEADER */
+header{
+    background:#222;
+    color:#fff;
+    padding:15px 25px;
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+}
+
+nav a{
+    color:#fff;
+    margin-left:15px;
+    text-decoration:none;
+}
+
+/* PRODUCT GRID */
+.grid{
+    display:grid;
+    grid-template-columns:repeat(3,1fr);
+    gap:20px;
+    padding:25px;
+}
+
+.card{
+    background:#fff;
+    padding:15px;
+    text-align:center;
+    border-radius:6px;
+}
+
+.card img{
+    width:100%;
+    height:300px;
+    object-fit:contain;
+}
+
+.price{
+    color:green;
+    font-weight:bold;
+    margin:8px 0;
+}
+
+.btn{
+    display:inline-block;
+    background:#005eff;
+    color:#fff;
+    padding:6px 12px;
+    border-radius:4px;
+    text-decoration:none;
+}
+
+/* FOOTER */
+
+footer {
+    background-color: #222;
+    color: white;
+    text-align: center;
+    padding: 10px;
+    margin-top: 30px;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <h2>Willcart - Laptops</h2>
+    <nav>
+        <a href="index.html">Home</a>
+       
+        <a href="login.html">Login</a>
+    </nav>
+</header>
+
+<div class="grid">
+      <!--1-->
+    <div class="card">
+        <img src="https://m.media-amazon.com/images/I/61ypi8f4N2L._SY450_.jpg
+">
+        <h3> ASUS TUF Gaming A15</h3>
+        <h5> ASUS TUF Gaming A15, 15.6" FHD (1920 x 1080), AMD Ryzen 7 7435HS, (16GB RAM/512GB SSD/RTX 3050/Windows 11/M365 Basic (1Year)*/Office Home 2024/Graphite Black/2.3 kg), FA506NCR-HN275WS</h5>
+       <h4><p class="price" >₹69,999</p></h4>
+       <h4><p class="price" style="color: gray;">M.R.P.: ₹91,990 </p></h4>
+         <a class="btn">Shop</a>
+        <h4></h4>
+    </div>
+    
+    <!--2-->
+    <div class="card">
+         <img src="https://m.media-amazon.com/images/I/71LuS4x7L8L._SY450_.jpg">
+         <h3>HP  Victus</h3>
+         <h5>   HP  Victus, 13th Gen i7-13620H, 6GB RTX 4050, 16GB DDR4(Upgradeable) 512GB SSD, 144Hz, 300nits, FHD, 15.6''/39.6cm, Win11, M365* Office24, Mica Silver, 2.3kg, fa2100/03/04tx, Gaming Laptop</h5>
+         <h4><p class="price" >-8% ₹92,990 </p></h4>
+         <h4><p class="price" style="color: gray;"> M.R.P.: ₹1,00,594</p></h4>
+         <a class="btn">Shop</a>
+        <h4></h4>
+    </div>
+
+<!--3-->
+   <div class="card">
+         <img src="https://m.media-amazon.com/images/I/51WgXPBL4nL._AC_UY327_FMwebp_QL65_.jpg">
+
+         <h3> Acer Nitro V 15</h3>
+         <h5>  acer Nitro V 15, AMD Ryzen 7-7445HS Octa-core Processor, NVIDIA GeForce RTX 4050-8 GB GDDR7, 16GB DDR5,512GB,FHD IPS,15.6"/ 39.62cm, 165Hz, Win 11 Home, Obsidian Black, 2.1KG, ANV15-42 Gaming Laptop</h5>
+         <h4><p class="price" >-27% ₹78,990</p></h4>
+         <h4><p class="price" style="color: gray;">M.R.P.: ₹1,08,299</p></h4>
+         <a class="btn">Shop</a>
+         <h4></h4>
+    </div>
+
+<!--4-->
+   <div class="card">
+         <img src="https://m.media-amazon.com/images/I/81pV6W6b0ML._SL1500_.jpg">
+         <h3>acer Nitro Lite 16</h3>
+         <h5>  acer Nitro Lite 16,13th Gen, Intel Core i7 13620H Processor,NVIDIA GeForce RTX 3050-6 GB GDDR6,16GB/ 512 GB,16.0"/40.64 cm,165 Hz, Win 11 Home, White, 1.95 kg, NL16-71G, Backlit KB,Gaming Laptop</h5>
+         <h4><p class="price"> -17% ₹73,999</p></h4>
+         <h4><p class="price" style="color: gray;"> M.R.P.: ₹88,999</p></h4>
+         <a class="btn">Shop</a>
+         <h4></h4>
+    </div>
+
+ <!--5-->
+   <div class="card">
+         <img src="https://m.media-amazon.com/images/I/81xQ0Y1ZwfL._SY450_.jpg">
+         <h3> Lenovo LOQ 2024</h3>
+         <h5> Lenovo LOQ 2024, 12th Gen Intel Core i5 12450HX, RTX 3050-6GB, 16GB RAM, 512GB SSD, FHD, 15.6"/39.6cm, 144Hz, Windows 11, Office 2024, Grey, 2.4Kg, 83GS00LNIN, 3 Mon. Game Pass, Gaming Laptop</h5>
+         <h4><p class="price"> -21% ₹68,990 </p></h4>
+         <h4><p class="price" style="color: gray;">M.R.P.: ₹87,390</p></h4>
+         <a class="btn">Shop</a>
+         <h4></h4>
+    </div>
+
+<!--6-->
+   <div class="card">
+        <img src="https://m.media-amazon.com/images/I/71TwTzVcVqL._AC_UY327_FMwebp_QL65_.jpg">
+         <h3>Samsung Galaxy Book4</h3>
+         <h5>Samsung Galaxy Book4 (Gray, 16GB RAM, 512GB SSD) ,15.6" Full HD Screen, Intel Core i5 1335U Processor | Windows 11 Home | MS Office 2021 |Fingerprint Reader | Intel Iris XE Graphics | RJ45 LAN Port</h5>
+         <h4><p class="price"> -33% ₹57,250</p></h4>
+         <h4><p class="price" style="color: gray;">M.R.P.: ₹85,000</p></h4>
+         <a class="btn">Shop</a>
+         <h4></h4>
+    </div>
+
+    </div>
+
+<footer>
+    © 2026 Willcart
+    <div class="footer-bottom">
+        <p>© 2026 WillcartElectronics. All rights reserved.</p>
+        <p>Secure Payments | Genuine Products | Fast Delivery</p>
+    </div>
+</footer>
+
+</body>
+</html>
